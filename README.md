@@ -1,6 +1,6 @@
 # Pulse Redis Clone ⚡
 
-![CI](https://github.com/YOUR_USERNAME/pulse-redis-clone/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/EventfulLiasion/pulse-redis-clone/actions/workflows/ci.yml/badge.svg)
 ![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)
 ![Deps](https://img.shields.io/badge/dependencies-0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -9,24 +9,30 @@ A Redis clone built from scratch — **zero dependencies**, pure Node.js.
 Implements the RESP2/RESP3 wire protocol, so real Redis clients
 (`redis-cli`, `ioredis`, `redis-py`) can talk to it.
 
-> Replace `YOUR_USERNAME` in the badge URL and `package.json` with your
-> GitHub username after pushing.
+## Quick start on Windows (ZIP)
 
-## Prerequisites
+1. Download and extract the full GitHub ZIP.
+2. Open the extracted `pulse-redis-clone-main` folder. It is already the project root; do not `cd pulse-redis-clone` again.
+3. Double-click `Run-PulseRedis.bat`. Or paste this into PowerShell from that folder:
 
-- Node.js **18+** (developed and tested on 18, 20, 22)
-- Nothing else — no packages to install, no build step.
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\Run-PulseRedis.ps1
+   ```
 
-## Quickstart
+The launcher uses Node.js 18+ if already available. Otherwise, it downloads the official Node.js 24.24.0 Windows ZIP to `%LOCALAPPDATA%\PulseRedisClone\runtime`, verifies its SHA-256 checksum, and runs it without a global install or PATH changes. The server opens in a separate window and the command-line client opens in the launcher window. No npm packages or `npm install` are needed. The first run needs internet access; later runs reuse the cached runtime.
+
+## Manual setup (macOS / Linux)
+
+Install Node.js 18 or newer, then open the extracted project folder in a terminal:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pulse-redis-clone.git
-cd pulse-redis-clone
-node src/server.js --port 6379 --dir ./data   # terminal 1: start the server
+node src/server.js --port 6379 --dir ./data
 ```
 
+In a second terminal in the same folder, connect with:
+
 ```bash
-node src/cli.js --port 6379                    # terminal 2: talk to it
+node src/cli.js --port 6379
 ```
 
 ```
