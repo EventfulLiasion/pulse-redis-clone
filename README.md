@@ -12,7 +12,7 @@ Implements the RESP2/RESP3 wire protocol, so real Redis clients
 ## Quick start on Windows (ZIP)
 
 1. Download and extract the full GitHub ZIP.
-2. Open the extracted `pulse-redis-clone-main` folder. It is already the project root; do not `cd pulse-redis-clone` again.
+2. Open the extracted project folder that contains `src` and `Run-PulseRedis.bat`.
 3. Double-click `Run-PulseRedis.bat`. Or paste this into PowerShell from that folder:
 
    ```powershell
